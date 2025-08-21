@@ -1,0 +1,218 @@
+[
+  {
+    "path": "/news",
+    "nav": 7,
+    "_rev": "dvw2aHYCLKLjpd5YczFp08",
+    "_type": "path",
+    "name": "News",
+    "_id": "07e4c50b-35ad-40c4-bb63-2e68c011fe84",
+    "_originalId": "07e4c50b-35ad-40c4-bb63-2e68c011fe84",
+    "level": "L1",
+    "_createdAt": "2024-07-01T20:15:30Z",
+    "_updatedAt": "2025-02-12T21:45:24Z"
+  },
+  {
+    "level": "L2",
+    "_createdAt": "2024-07-01T20:15:03Z",
+    "_rev": "AJVJVObFUPWewZSbi2ujf5",
+    "_id": "19cce045-6ac6-463c-9b1b-659e8bd71357",
+    "_updatedAt": "2025-01-15T23:19:25Z",
+    "parent": {
+      "_ref": "b37f6003-9a61-4ce7-8dbe-e261617defc2",
+      "_type": "reference"
+    },
+    "_type": "path",
+    "name": "Philosophy",
+    "_originalId": "19cce045-6ac6-463c-9b1b-659e8bd71357",
+    "path": "/philosophy"
+  },
+  {
+    "path": "/events",
+    "level": "L2",
+    "_createdAt": "2024-07-01T20:16:00Z",
+    "_rev": "AJVJVObFUPWewZSbi2ujf5",
+    "_updatedAt": "2025-01-15T23:19:25Z",
+    "_originalId": "1e29c90c-51be-48ea-8b33-c8bb34af9255",
+    "parent": {
+      "_ref": "07e4c50b-35ad-40c4-bb63-2e68c011fe84",
+      "_type": "reference"
+    },
+    "_type": "path",
+    "name": "Events",
+    "_id": "1e29c90c-51be-48ea-8b33-c8bb34af9255"
+  },
+  {
+    "level": "L1",
+    "_createdAt": "2025-02-16T22:55:49Z",
+    "_rev": "zhkNJd7XjAllhqPa8AVkgp",
+    "name": "Taxonomy",
+    "_id": "23061586-4975-47af-9fcd-b9c41f4da730",
+    "_updatedAt": "2025-02-16T22:57:15Z",
+    "_originalId": "23061586-4975-47af-9fcd-b9c41f4da730",
+    "path": "/t",
+    "_type": "path",
+    "description": "Dynamic content generated from taxonomies."
+  },
+  {
+    "parent": {
+      "_ref": "b37f6003-9a61-4ce7-8dbe-e261617defc2",
+      "_type": "reference"
+    },
+    "path": "/locations",
+    "_createdAt": "2024-10-29T19:32:26Z",
+    "name": "Locations",
+    "_id": "237a6996-ddcd-4ce9-b034-b45a9009bfc6",
+    "_updatedAt": "2025-02-05T14:26:29Z",
+    "_originalId": "237a6996-ddcd-4ce9-b034-b45a9009bfc6",
+    "level": "L2",
+    "_rev": "iJdwpHKb3gbIpo64ntddid",
+    "_type": "path"
+  },
+  {
+    "_rev": "AJVJVObFUPWewZSbi2ujf5",
+    "_id": "2b1ad210-791b-4415-8bbd-b35cbdfa8c7e",
+    "_updatedAt": "2025-01-15T23:19:25Z",
+    "_originalId": "2b1ad210-791b-4415-8bbd-b35cbdfa8c7e",
+    "_type": "path",
+    "name": "Press",
+    "parent": {
+      "_ref": "07e4c50b-35ad-40c4-bb63-2e68c011fe84",
+      "_type": "reference"
+    },
+    "path": "/press",
+    "level": "L2",
+    "_createdAt": "2024-07-01T20:15:45Z"
+  },
+  {
+    "name": "Media",
+    "_id": "2e8d44ae-9c1b-4470-a240-d50003eaa40c",
+    "path": "/media",
+    "level": "L2",
+    "_rev": "AJVJVObFUPWewZSbi2ujf5",
+    "_updatedAt": "2025-01-15T23:19:25Z",
+    "_originalId": "2e8d44ae-9c1b-4470-a240-d50003eaa40c",
+    "parent": {
+      "_type": "reference",
+      "_ref": "07e4c50b-35ad-40c4-bb63-2e68c011fe84"
+    },
+    "_createdAt": "2024-11-06T21:46:54Z",
+    "_type": "path"
+  },
+  {
+    "level": "L1",
+    "_createdAt": "2025-02-16T22:53:36Z",
+    "_rev": "KB0lpK1XDONL1QS4DNAMH3",
+    "name": "RFP",
+    "_id": "30037dcd-39ab-4312-ac4f-377291e11239",
+    "path": "/r",
+    "_type": "path",
+    "description": "Password protected for proposals",
+    "_updatedAt": "2025-02-16T22:54:57Z",
+    "_originalId": "30037dcd-39ab-4312-ac4f-377291e11239"
+  },
+  {
+    "nav": 3,
+    "_createdAt": "2024-07-01T20:15:17Z",
+    "_type": "path",
+    "_id": "526ea324-5294-4a64-84f9-c6bbb533811a",
+    "_originalId": "526ea324-5294-4a64-84f9-c6bbb533811a",
+    "path": "/work",
+    "level": "L1",
+    "_rev": "dvw2aHYCLKLjpd5YczFsFu",
+    "name": "Work",
+    "_updatedAt": "2025-02-12T21:45:56Z"
+  },
+  {
+    "_createdAt": "2024-10-29T19:33:06Z",
+    "_rev": "Ck70Ri4yn6Tjn6QD5aj917",
+    "_type": "path",
+    "_updatedAt": "2025-02-05T14:25:31Z",
+    "_originalId": "550f9201-75c1-4ff8-b6c8-1693b7da547c",
+    "path": "/legal",
+    "level": "L1",
+    "name": "Legal",
+    "_id": "550f9201-75c1-4ff8-b6c8-1693b7da547c"
+  },
+  {
+    "_createdAt": "2024-07-01T20:14:38Z",
+    "_rev": "dvw2aHYCLKLjpd5YczFrbY",
+    "_type": "path",
+    "_id": "68282010-c377-4f83-b9a7-fc326e89c126",
+    "_originalId": "68282010-c377-4f83-b9a7-fc326e89c126",
+    "path": "/services",
+    "nav": 5,
+    "level": "L1",
+    "name": "Services",
+    "_updatedAt": "2025-02-12T21:45:43Z"
+  },
+  {
+    "_createdAt": "2024-07-01T20:16:40Z",
+    "_id": "6ee5978d-f331-498b-82a0-9b6ffa636b69",
+    "_updatedAt": "2025-02-12T21:44:02Z",
+    "path": "/careers",
+    "_rev": "dvw2aHYCLKLjpd5YczFhhG",
+    "_type": "path",
+    "name": "Careers",
+    "_originalId": "6ee5978d-f331-498b-82a0-9b6ffa636b69",
+    "nav": 6,
+    "level": "L1"
+  },
+  {
+    "_rev": "jGHNK2T7WRTGSZ6CrjnNoy",
+    "_updatedAt": "2025-01-15T23:18:59Z",
+    "_originalId": "8cee73fe-f44b-4fec-9c1d-cc0792d122e0",
+    "nav": 1,
+    "_createdAt": "2024-07-01T20:14:05Z",
+    "_type": "path",
+    "name": "Home",
+    "_id": "8cee73fe-f44b-4fec-9c1d-cc0792d122e0",
+    "level": "L0"
+  },
+  {
+    "path": "/contact",
+    "nav": 2,
+    "_createdAt": "2024-07-01T20:16:51Z",
+    "_rev": "SN70EfcYDDkiR9D9hOMpPX",
+    "level": "L1",
+    "_type": "path",
+    "name": "Contact",
+    "_id": "967fdcc6-8265-4bd0-8a59-32bebb5a7b6c",
+    "_updatedAt": "2025-02-12T21:44:53Z",
+    "_originalId": "967fdcc6-8265-4bd0-8a59-32bebb5a7b6c"
+  },
+  {
+    "_rev": "8oHHd5dfaHxyhgerkNNBSu",
+    "_updatedAt": "2025-02-12T21:43:41Z",
+    "_originalId": "b37f6003-9a61-4ce7-8dbe-e261617defc2",
+    "path": "/about-us",
+    "nav": 4,
+    "_createdAt": "2024-07-01T20:16:25Z",
+    "_type": "path",
+    "name": "About Us",
+    "_id": "b37f6003-9a61-4ce7-8dbe-e261617defc2",
+    "level": "L1"
+  },
+  {
+    "_updatedAt": "2025-02-16T22:57:00Z",
+    "_originalId": "c1a21717-2757-4444-a0e9-1e031c00ab59",
+    "path": "/q",
+    "_rev": "qQoQtfI6yti9eLOP58PA7M",
+    "name": "Query",
+    "description": "Dynamic contented generated from user queries.",
+    "_id": "c1a21717-2757-4444-a0e9-1e031c00ab59",
+    "level": "L1",
+    "_createdAt": "2025-02-16T22:56:29Z",
+    "_type": "path"
+  },
+  {
+    "level": "L0",
+    "_createdAt": "2025-02-16T23:44:22Z",
+    "_rev": "zhkNJd7XjAllhqPa8AXELv",
+    "name": "Marketing",
+    "_id": "d018eb41-c2c4-4edc-9073-026150bd28e4",
+    "_updatedAt": "2025-02-16T23:44:59Z",
+    "_type": "path",
+    "description": "Marketing splash content",
+    "_originalId": "d018eb41-c2c4-4edc-9073-026150bd28e4"
+  }
+]

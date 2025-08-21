@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "next build && sanity schema deploy --manifest-dir ./public/studio/static",
+  "outputDirectory": ".next"
+}
